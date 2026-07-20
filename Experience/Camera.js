@@ -23,7 +23,7 @@ export default class Camera {
         );
         this.scene.add(this.perspectiveCamera);
         this.perspectiveCamera.position.x = 29;
-        this.perspectiveCamera.position.y = 14;
+        this.perspectiveCamera.position.y = 15;
         this.perspectiveCamera.position.z = 12;
     }
 
